@@ -1,0 +1,37 @@
+#COGS 121 - Assignment 2
+In this assignment, you will use the data available from a user’s Facebook or Instagram (as we did in assignment 1) and create two visual representations of the data using the C3JS and D3JS JavaScript libraries. Visualizing data like this will give the user a better and visually more appealing way to look at their own data and gain a better understanding of what it means. Visualizations are generally intended for presenting complex information in a quick and clear fashion.
+
+For example, Immersion - an application by MIT Media Labs, lets you login with your email provider and visualizes your contacts and their connectedness based on the amount of emails that were sent among you and your contacts. The visual representation makes it easy for us to understand our email history after just a few minutes of interacting with the visual model. You can try Immersion here: https://immersion.media.mit.edu
+
+##The Assignment
+Create a c3js and d3js visualization of social media data, providing the user an interactive feedback about what the data means. Interactive visualization means that you don’t just make a visual representation of the data but also allow the user to interact with your visualization in some way (for example, by hovering over a part of the visualization they will see additional data, or clicking a button will organize the data in a different way, etc.) You can build app on your application from assignment 1 and use data from Facebook, Twitter or any other site that you wish (LinkedIn, Instagram, etc.).
+
+##General Requirements:
+1. Use Social Media Web APIs to extract content from social media websites like Facebook, LinkedIN, Twitter, Instagram etc.
+2. Server should be NodeJS and the OAuth should be handled on the server side (using libraries like Passport, Instagram-Node-Lib, FBGraph etc.)
+3. Use the C3JS and D3 Javascript library to visualize data extracted from social media as mentioned in (1) and (2).  
+ * ** For D3JS only, you are NOT required to build the visualization from scratch.  You may search online for an existing visualization and fit your data into it, and make modifications as needed.**
+ * please keep the C3JS and D3JS visualization on separate pages, and be sure to make clear which is which.
+ * Both visualizations should use different sets of data, there should be two distinct visualizations which display different information
+4. Your application’s UI should adhere to atleast two of the concepts you learnt about Design Principles. (e.g. Feedback about an Ajax call using visual spinners while the call is in process). Describe the Design Principles followed in the README file. The README file should be in the top directory of your Github repo.
+5. Your visualization has to be interactive (not static).
+
+##A quick primer on C3/D3 framework :
+D3 stands for Data-Driven Documents. It is a javascript library for visualizing large amounts of data in an easy-to-understand manner. You can find examples on how to use D3 JavaScript library at www.d3js.org. All the visualizations in D3 are rendered using Scalable Vector Graphics (SVG) technology. Knowledge on SVG is not necessary to complete this assignment, however it is an interesting technology to know about. 
+
+To get an understanding of what visualizations are possible using D3, check the galleries page in D3 wiki (https://github.com/mbostock/d3/wiki/Gallery) and an exhaustive list of
+possible visualizations can be found in the D3 creator’s page (http://bl.ocks.org/mbostock). The best way to learn visualizations in D3 is by first deciding on a visualization from those referred to earlier, and then to carefully go through the source code of that sample visualization.  The resources mentioned below will help you get started on D3 from scratch.
+
+C3JS (http://c3js.org/) is a library built on top of D3JS which has a much lower barrier to entry, and contains useful, interactive visualizations out of the box with just a few configurations.  
+
+##Useful Resources:
+* http://d3js.org/ - Gives a walkthrough on how to get started with D3.
+* http://www.codecademy.com/courses/web-beginner-en-kcP9b/0/1 - Code Academy environment to learn D3 visualizations.
+* https://vida.io/explore - Videos and online editing environment for testing out D3 code. After choosing a visualization you are interested in, click “Clone” to see the source code that renders the beautiful visulization.
+* https://github.com/mbostock/d3/wiki - Setup and Tutorials, official site.
+* http://www.nytimes.com/interactive/2012/02/13/us/politics/2013-budget-proposal-g raphic.html
+* http://www.brightpointinc.com/interactive/political_influence/index.html 
+* http://bl.ocks.org/mbostock/1341021
+* http://square.github.io/crossfilter/
+* http://mbostock.github.io/d3/talk/20111116/iris-splom.html
+* http://christopheviau.com/d3list/ - Over 1000 examples with d3
