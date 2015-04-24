@@ -14,7 +14,7 @@ Create a c3js and d3js visualization of social media data, providing the user an
 5. Improve upon the existing D3JS visualization given in the code to include displaying user data upon hovering over a bar in the chart.
 4. Create a brand new D3JS visualization to represent data extracted from social media as mentioned in (1) and (2).  
  * ** For D3JS only, you are NOT required to build the visualization from scratch.  You may search online for an existing visualization and fit your data into it, and make modifications as needed.**
- * students that DO build their own D3JS visualizations, however, are likely to receive additional points (extra credit)
+ * students that DO build their own D3JS visualizations, however, are likely to receive additional points (extra credit) We will be providing extremely limited technical assistance on the d3js visualizations.
  * please keep the created C3JS and D3JS visualization on separate pages, and be sure to make clear which is which.  Leave the given D3JS visualization as is (on its own route).
  * All three visualizations should use different sets of data, there should be three distinct visualizations which display different information.
 5. Your application’s UI should adhere to at least two of the concepts you learnt about Design Principles. (e.g. Feedback about an Ajax call using visual spinners while the call is in process). Describe the Design Principles followed in the README file. The README file should be in the top directory of your Github repo.
