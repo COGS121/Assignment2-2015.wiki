@@ -1,4 +1,7 @@
 #COGS 121 - Assignment 2
+
+***Due: Wednesday 4/8, 11:59pm***
+
 In this assignment, you will use the data available from a user’s Instagram or other social media website (as we did in assignment 1) and create two visual representations of the data using the C3JS and D3JS JavaScript libraries. Visualizing data like this will give the user a better and visually more appealing way to look at their own data and gain a better understanding of what it means. Visualizations are generally intended for presenting complex information in a quick and clear fashion.
 
 For example, Immersion - an application by MIT Media Labs, lets you login with your email provider and visualizes your contacts and their connectedness based on the amount of emails that were sent among you and your contacts. The visual representation makes it easy for us to understand our email history after just a few minutes of interacting with the visual model. You can try Immersion here: https://immersion.media.mit.edu
