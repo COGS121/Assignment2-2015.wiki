@@ -1,6 +1,6 @@
 #COGS 121 - Assignment 2
 
-***Due: Wednesday 4/8, 11:59pm***
+***Due: Friday 5/1, 11:59pm***
 
 In this assignment, you will use the data available from a user’s Instagram or other social media website (as we did in assignment 1) and create two visual representations of the data using the C3JS and D3JS JavaScript libraries. Visualizing data like this will give the user a better and visually more appealing way to look at their own data and gain a better understanding of what it means. Visualizations are generally intended for presenting complex information in a quick and clear fashion.
 
