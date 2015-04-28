@@ -22,6 +22,7 @@ Create a c3js and d3js visualization of social media data, providing the user an
  * All three visualizations should use different sets of data, there should be three distinct visualizations which display different information.
 5. Your application’s UI should adhere to at least two of the concepts you learnt about Design Principles. (e.g. Feedback about an Ajax call using visual spinners while the call is in process). Describe the Design Principles followed in the README file. The README file should be in the top directory of your Github repo.
 6. Your visualizations have to be interactive (not static).
+7. Your application needs to be FULLY WORKING on Heroku.  Points will be deducted if functionality does not work as expected on Heroku.  Be sure to have a page or navigation bar (which ideally is the first page the user will see), that links to the rest of the visualizations in your application.
 
 ##A quick primer on C3/D3 framework :
 D3 stands for Data-Driven Documents. It is a javascript library for visualizing large amounts of data in an easy-to-understand manner. You can find examples on how to use D3 JavaScript library at www.d3js.org. All the visualizations in D3 are rendered using Scalable Vector Graphics (SVG) technology. Knowledge on SVG is not necessary to complete this assignment, however it is an interesting technology to know about. 
