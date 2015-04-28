@@ -14,7 +14,7 @@ Create a c3js and d3js visualization of social media data, providing the user an
 2. Server should be NodeJS and the OAuth should be handled on the server side (using libraries like Passport, Instagram-Node-Lib etc.)
 3. Create a brand new C3JS visualization from a data set of your choosing as mentioned in (1).
 4. Improve upon the existing D3JS visualization given in the code to include sorting users by media count from smallest to largest.  
-5. Improve upon the existing D3JS visualization given in the code to include displaying user data upon hovering over a bar in the chart.
+5. Improve upon the existing D3JS visualization given in the code to include displaying user data upon hovering over a bar in the chart. (Otherwise known as a tooltip, I recommend taking a look at https://github.com/Caged/d3-tip to keep it simple)
 4. Create a brand new D3JS visualization to represent data extracted from social media as mentioned in (1) and (2).  
  * ** For D3JS only, you are NOT required to build the visualization from scratch.  You may search online for an existing visualization and fit your data into it, and make modifications as needed.**
  * students that DO build their own D3JS visualizations, however, are likely to receive additional points (extra credit) We will be providing extremely limited technical assistance on the d3js visualizations.
